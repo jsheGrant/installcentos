@@ -1,4 +1,4 @@
-# slack-bolt-app
+# etude
 
 [![etBoothValidator](./logo.png)](https://etBoothValidator.meiryo7743.net)
 
