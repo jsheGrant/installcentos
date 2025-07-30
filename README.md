@@ -1,4 +1,4 @@
-# etude
+# ssi-measure
 
 [![etBoothValidator](./logo.png)](https://etBoothValidator.meiryo7743.net)
 
