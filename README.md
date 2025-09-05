@@ -1,4 +1,4 @@
-# Study
+# SYNPROXY
 
 [![etBoothValidator](./logo.png)](https://etBoothValidator.meiryo7743.net)
 
